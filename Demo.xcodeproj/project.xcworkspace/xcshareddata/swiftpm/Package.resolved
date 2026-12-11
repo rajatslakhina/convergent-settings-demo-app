@@ -1,0 +1,15 @@
+{
+  "originHash" : "c41c51dc3550b587df9db23c539027a0dc2f7d522bd569b4fb9f13a998872d35",
+  "pins" : [
+    {
+      "identity" : "convergent-settings-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rajatslakhina/convergent-settings-kit.git",
+      "state" : {
+        "revision" : "eca430cb635a02e3a756e9d7be90e4d080f17c2b",
+        "version" : "3.0.5"
+      }
+    }
+  ],
+  "version" : 3
+}
