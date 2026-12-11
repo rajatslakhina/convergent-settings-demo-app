@@ -31,7 +31,7 @@ The store is `SimulatedKeyValueCloud` from the library. It models per-key last-w
 ## How to run it
 
 1. `git clone https://github.com/rajatslakhina/convergent-settings-demo-app.git`
-2. Open `Demo.xcodeproj` in Xcode 26 or later. The app uses an iOS 26 SDK API, and it was built and run with Xcode 27.2. Xcode resolves `convergent-settings-kit` from GitHub, up to the next major version from 3.0.8. The demo is pinned to 3.0.8, the version it was run against.
+2. Open `Demo.xcodeproj` in Xcode 26 or later. The app uses an iOS 26 SDK API, and it was built and run with Xcode 27.2. Xcode resolves `convergent-settings-kit` from GitHub, up to the next major version from 3.0.9. The demo is pinned to 3.0.9, the version it was run against.
 3. Select the **Demo** scheme and an iPhone simulator running iOS 17 or later.
 4. Build and run, then tap **Offline edits** or **Same-setting conflict**. Switch the mode picker and run it again.
 
@@ -39,7 +39,7 @@ Launch arguments, used for the screenshots: `-mode sharded|naive`, `-scenario of
 
 ## Verification
 
-- **Ran on the iOS Simulator.** A dedicated iPhone 17 Pro simulator (iOS 27.2, Xcode 27.2 on macOS 27.2.1) ran this project's code at commit `eff6956`. Later commits change only this README and the screenshots. The build resolved `convergent-settings-kit` 3.0.8 from GitHub. The app was launched five times with the launch arguments above, and on each launch `ps` on the Mac showed the app's process still running 5 seconds later. The five screenshots on this page were captured from those runs.
+- **Ran on the iOS Simulator.** A dedicated iPhone 17 Pro simulator (iOS 27.2, Xcode 27.2 on macOS 27.2.1) ran this project's code at commit `de53820`. Later commits change only this README and the screenshots. The build resolved `convergent-settings-kit` 3.0.9 from GitHub. The app was launched five times with the launch arguments above, and on each launch `ps` on the Mac showed the app's process still running 5 seconds later. The five screenshots on this page were captured from those runs.
 - **CI** ([Actions](../../actions)) is configured to resolve the package from GitHub with `xcodebuild -resolvePackageDependencies`. It then builds the `Demo` scheme for `generic/platform=iOS Simulator`, with Swift warnings treated as errors for the app target.
 - **Not verified:** real iCloud sync. The demo uses the library's in-process `SimulatedKeyValueCloud`.
 
