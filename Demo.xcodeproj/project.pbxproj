@@ -252,7 +252,7 @@
 			repositoryURL = "https://github.com/rajatslakhina/convergent-settings-kit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.0.8;
+				minimumVersion = 3.0.9;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
