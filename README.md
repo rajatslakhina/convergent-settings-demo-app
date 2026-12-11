@@ -31,7 +31,7 @@ The store is `SimulatedKeyValueCloud` from the library. It models per-key last-w
 ## How to run it
 
 1. `git clone https://github.com/rajatslakhina/convergent-settings-demo-app.git`
-2. Open `Demo.xcodeproj` in Xcode 26 or later. The app uses an iOS 26 SDK API, and it was built and run with Xcode 27.2. Xcode resolves `convergent-settings-kit` from GitHub, up to the next major version from 3.0.5.
+2. Open `Demo.xcodeproj` in Xcode 26 or later. The app uses an iOS 26 SDK API, and it was built and run with Xcode 27.2. Xcode resolves `convergent-settings-kit` from GitHub, up to the next major version from 3.0.5. The demo is pinned to 3.0.5, the version it was run against. Later 3.0.x releases change only docs and tests.
 3. Select the **Demo** scheme and an iPhone simulator running iOS 17 or later.
 4. Build and run, then tap **Offline edits** or **Same-setting conflict**. Switch the mode picker and run it again.
 
