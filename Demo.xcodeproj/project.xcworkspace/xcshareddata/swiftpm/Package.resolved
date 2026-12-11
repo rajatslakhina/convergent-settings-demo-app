@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/rajatslakhina/convergent-settings-kit.git",
       "state" : {
-        "revision" : "eca430cb635a02e3a756e9d7be90e4d080f17c2b",
-        "version" : "3.0.5"
+        "revision" : "e9f85c078ab30956c9b5ef37f5fb0b04a224ee65",
+        "version" : "3.0.8"
       }
     }
   ],
