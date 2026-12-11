@@ -39,7 +39,7 @@ Launch arguments, used for the screenshots: `-mode sharded|naive`, `-scenario of
 
 ## Verification
 
-- **Ran on the iOS Simulator.** A dedicated iPhone 17 Pro simulator (iOS 27.2, Xcode 27.2 on macOS 27.2.1) ran this project's code at commit CODECOMMIT. Later commits change only this README and the screenshots. The build resolved `convergent-settings-kit` 3.0.5 from GitHub. The app was launched five times with the launch arguments above, and on each launch `ps` on the Mac showed the app's process still running 5 seconds later. The five screenshots on this page were captured from those runs.
+- **Ran on the iOS Simulator.** A dedicated iPhone 17 Pro simulator (iOS 27.2, Xcode 27.2 on macOS 27.2.1) ran this project's code at commit `c1b9862`. Later commits change only this README and the screenshots. The build resolved `convergent-settings-kit` 3.0.5 from GitHub. The app was launched five times with the launch arguments above, and on each launch `ps` on the Mac showed the app's process still running 5 seconds later. The five screenshots on this page were captured from those runs.
 - **CI** ([Actions](../../actions)) is configured to resolve the package from GitHub with `xcodebuild -resolvePackageDependencies`. It then builds the `Demo` scheme for `generic/platform=iOS Simulator`, with Swift warnings treated as errors for the app target.
 - **Not verified:** real iCloud sync. The demo uses the library's in-process `SimulatedKeyValueCloud`.
 
